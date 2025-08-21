@@ -1,12 +1,12 @@
 import React from 'react';
 import { SafeAreaView, StyleSheet, StatusBar } from 'react-native';
-import CounterApp from './CounterApp'; // Import the new component
+import ColorChangerApp from './ColorChangerApp'; // Import the new component
 
 const App = () => {
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar barStyle="dark-content" />
-      <CounterApp />
+      <ColorChangerApp />
     </SafeAreaView>
   );
 };
