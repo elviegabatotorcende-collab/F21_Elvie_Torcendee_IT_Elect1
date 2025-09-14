@@ -1,20 +1,12 @@
-import React from 'react';
-import { SafeAreaView, StyleSheet, StatusBar } from 'react-native';
-import ColorChangerApp from './ColorChangerApp'; // Import the new component
+import ChatScreen from './ChatScreen';
+import React from "react";
+import Comment from "./Comment";
 
-const App = () => {
+export default function App() {
   return (
-    <SafeAreaView style={styles.container}>
-      <StatusBar barStyle="dark-content" />
-      <ColorChangerApp />
-    </SafeAreaView>
-  );
-};
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
-
-export default App;
+        <>
+          <ChatScreen />
+          <Comment />
+        </>
+    )
+}
